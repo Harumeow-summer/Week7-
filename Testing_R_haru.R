@@ -9,9 +9,7 @@ install.packages(c(
   "here",
   "knitr",
   "rmarkdown"
-))
-
-
+)
 
 library(tidyverse)
 
@@ -85,5 +83,4 @@ ibm_data <- ibm_query |>
   collect()
 
 ibm_data
-
-write_csv(crsp_daily, here("data", "processed", "crsp_daily_2020_2025.csv"))
+write_csv(crsp_daily, "crsp_daily_2020_2025.csv")
