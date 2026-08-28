@@ -84,3 +84,5 @@ ibm_data <- ibm_query |>
 
 ibm_data
 write_csv(crsp_daily, "crsp_daily_2020_2025.csv")
+
+#test
